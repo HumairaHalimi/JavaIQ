@@ -16,9 +16,9 @@ public class CharOccurence {
 //        }
 //        System.out.println(charCount);
         String str = "Afghanistan";
-        HashMap<Character, Integer> charCount= new HashMap<>();
-        for (char ch : str.toCharArray()){
-            if(charCount.containsKey(ch)){
+        HashMap<Character, Integer> charCount = new HashMap<>();
+        for (char ch : str.toCharArray()) {
+            if (charCount.containsKey(ch)) {
                 charCount.put(ch, charCount.get(ch) + 1);
             } else {
                 charCount.put(ch, 1);
